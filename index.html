@@ -37,6 +37,24 @@
             text-align: center;
             color: #333;
             margin: 0;
+            margin-bottom: 40px;
+        }
+        .snoopy-container {
+            perspective: 1000px;
+        }
+        .snoopy-3d {
+            width: 150px;
+            height: 150px;
+            animation: spin3d 4s infinite linear;
+            transform-style: preserve-3d;
+        }
+        @keyframes spin3d {
+            0% {
+                transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+            }
+            100% {
+                transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+            }
         }
     </style>
 </head>
@@ -49,12 +67,66 @@
 
     <div id="es-content" class="content">
         <h1>🚧 En Construcción 🚧</h1>
+        <div class="snoopy-container">
+            <svg class="snoopy-3d" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cuerpo -->
+                <ellipse cx="50" cy="60" rx="25" ry="20" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Cabeza -->
+                <circle cx="50" cy="30" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Orejas -->
+                <ellipse cx="35" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <ellipse cx="65" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <!-- Hocico -->
+                <ellipse cx="50" cy="35" rx="6" ry="5" fill="#000"/>
+                <!-- Ojos -->
+                <circle cx="44" cy="26" r="2" fill="#000"/>
+                <circle cx="56" cy="26" r="2" fill="#000"/>
+                <!-- Cola -->
+                <path d="M 70 55 Q 85 50 80 35" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+        </div>
     </div>
     <div id="en-content" class="content" hidden>
         <h1>🚧 Under Construction 🚧</h1>
+        <div class="snoopy-container">
+            <svg class="snoopy-3d" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cuerpo -->
+                <ellipse cx="50" cy="60" rx="25" ry="20" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Cabeza -->
+                <circle cx="50" cy="30" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Orejas -->
+                <ellipse cx="35" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <ellipse cx="65" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <!-- Hocico -->
+                <ellipse cx="50" cy="35" rx="6" ry="5" fill="#000"/>
+                <!-- Ojos -->
+                <circle cx="44" cy="26" r="2" fill="#000"/>
+                <circle cx="56" cy="26" r="2" fill="#000"/>
+                <!-- Cola -->
+                <path d="M 70 55 Q 85 50 80 35" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+        </div>
     </div>
     <div id="ar-content" class="content" hidden>
         <h1>🚧 قيد الإنشاء 🚧</h1>
+        <div class="snoopy-container">
+            <svg class="snoopy-3d" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cuerpo -->
+                <ellipse cx="50" cy="60" rx="25" ry="20" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Cabeza -->
+                <circle cx="50" cy="30" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+                <!-- Orejas -->
+                <ellipse cx="35" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <ellipse cx="65" cy="12" rx="8" ry="12" fill="#000" stroke="#000" stroke-width="2"/>
+                <!-- Hocico -->
+                <ellipse cx="50" cy="35" rx="6" ry="5" fill="#000"/>
+                <!-- Ojos -->
+                <circle cx="44" cy="26" r="2" fill="#000"/>
+                <circle cx="56" cy="26" r="2" fill="#000"/>
+                <!-- Cola -->
+                <path d="M 70 55 Q 85 50 80 35" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </svg>
+        </div>
     </div>
 
     <script>
